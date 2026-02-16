@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+</head>
+<body>
+    <h1>Username : <%=post.username%></h1>
+    <form action="/posts/<%=post.id%>?_method=PATCH" method="post">
+        <label for="">Enter your message</label>
+        <br>
+        <textarea name="message" cols="20" rows="5"" required><%=post.message%> </textarea>
+        <br>
+        <br>
+        <button>Submit</button>
+    </form>
+</body>
+</html>
